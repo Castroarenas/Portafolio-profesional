@@ -100,6 +100,15 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 }
 @media (max-width:480px){.skills{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media print {
+  header.top{display:none}
+  body{background:#FFFFFF}
+  .projects{grid-template-columns:1fr}
+  .card{break-inside:avoid;page-break-inside:avoid;box-shadow:none}
+  .job{break-inside:avoid;page-break-inside:avoid}
+  .btns,.more,.card a.go{display:none}
+  section{padding:40px 0}
+}
 </style>
 </head>
 <body>
